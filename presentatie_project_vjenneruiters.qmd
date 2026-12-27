@@ -36,3 +36,15 @@ format:
 ></iframe>
 
 <p style="margin-top:8px;font-size:12px;"><a href="dist/index.html?presentation=1" target="_blank" rel="noopener">Open het interactieve dashboard met bewerkbare aannames en uitkomsten in een apart venster</a></p>
+
+## Stappen
+
+- Vergunning aanvragen
+- Eerste stappen financiering
+- Ledenwerving
+- Financiering
+- Start project
+- Dan; jaarlijkse ledenvergadering, terugbetaling lening en rente
+
+## Dank en vragen
+
