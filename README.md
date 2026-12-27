@@ -1,4 +1,4 @@
-# Analyse BC dashboard
+# Analyse rendement zonnepanelen
 
 Een Nederlandstalig dashboard voor `Analyse BC.xlsx`. React rendert de interface en SVG-grafieken; D3 wordt gebruikt voor aggregaties, schalen en chartgeneratoren. De jaarmodellen worden herberekend vanuit de invoercellen van `Blad1`. De aannames kunnen ook rechtstreeks in het dashboard worden aangepast; grafieken, totalen en jaarwaarden rekenen dan direct mee.
 

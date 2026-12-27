@@ -94,7 +94,7 @@ export default function App() {
         row.endingDebt.toFixed(2),
       ]),
     ];
-    downloadCsv('analyse-bc-jaarwaarden.csv', rows);
+    downloadCsv('analyse-rendement-zonnepanelen-jaarwaarden.csv', rows);
   };
 
   const kpis = model && selectedRow ? [
@@ -124,10 +124,10 @@ export default function App() {
   return (
     <div className={`app-shell${presentationMode ? ' presentation-mode' : ''}${presentationMode && assumptionsOpen ? ' assumptions-open' : ''}`}>
       <header className="topbar">
-        <a className="brand" href="#" aria-label="Analyse BC home">
-          <span className="brand-mark">BC</span>
+        <a className="brand" href="#" aria-label="Analyse rendement zonnepanelen home">
+          <span className="brand-mark">AR</span>
           <span>
-            <span className="brand-name">Analyse BC</span>
+            <span className="brand-name">Analyse rendement zonnepanelen</span>
             <span className="brand-subtitle">Zon-PV coöperatie</span>
           </span>
         </a>
@@ -155,7 +155,7 @@ export default function App() {
         <div className="presentation-heading">
           <div>
             <p className="eyebrow">PROJECT ZONNEPANELEN VJENNERUITERS</p>
-            <h1>Analyse BC</h1>
+            <h1>Analyse rendement zonnepanelen</h1>
           </div>
           <div className="presentation-heading-meta">
             <span>{source?.fileName ?? 'Analyse BC.xlsx'} · {years.length || 15} analysejaren</span>

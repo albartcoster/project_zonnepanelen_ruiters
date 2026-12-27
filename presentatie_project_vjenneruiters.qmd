@@ -30,7 +30,7 @@ format:
 
 <iframe
   src="dist/index.html?presentation=1"
-  title="Interactief dashboard Analyse BC"
+  title="Interactief dashboard Analyse rendement zonnepanelen"
   loading="eager"
   style="display:block;width:100%;height:560px;border:0;border-radius:12px;background:#f3f6f7;"
 ></iframe>
