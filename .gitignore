@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vite/
+*.local
+.DS_Store
+_site/
+
+# Lokale RStudio- en privébestanden
+.Rhistory
+.Rproj.user/
+~$*
+20250723_ruiters-met-silderhuis.docx
+contact Rik Silderhuis.docx
+presentation-check.png
+project_vjenneruiters.Rproj
+
+# Door CI gegenereerde presentaties
+presentatie_project_vjenneruiters.html
+presentatie_project_vjenneruiters_files/

@@ -1,0 +1,63 @@
+name: Publiceer GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository uitchecken
+        uses: actions/checkout@v7
+
+      - name: Node.js installeren
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Afhankelijkheden installeren
+        run: npm ci
+
+      - name: Tests uitvoeren
+        run: npm test
+
+      - name: Dashboard bouwen
+        run: npm run build
+
+      - name: Quarto installeren
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Presentatie renderen
+        run: quarto render presentatie_project_vjenneruiters.qmd
+
+      - name: Statische site samenstellen
+        run: |
+          rm -rf _site
+          mkdir -p _site/dist
+          cp -R dist/. _site/dist/
+          cp -R presentatie_project_vjenneruiters_files _site/
+          cp -R public _site/
+          cp presentatie_project_vjenneruiters.html _site/index.html
+
+      - name: Pages configureren
+        uses: actions/configure-pages@v6
+
+      - name: Pages-artifact uploaden
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Naar GitHub Pages publiceren
+        uses: actions/deploy-pages@v5

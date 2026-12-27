@@ -1,0 +1,38 @@
+---
+title: "Project zonnepanelen Vjenneruiters"
+author: "Energiek Twenterand"
+include-in-header:
+  - presentatie-header.html
+format:
+  revealjs:
+    smaller: true
+    scrollable: true
+---
+
+## Motivatie
+
+- Nieuw dak op manege
+- Oppervlakte dak kan gebruikt worden voor opwekking duurzame energie
+- Subsidieregeling Coöperatieve Energieopwekking bestaat, daarmee gegarandeerde prijs voor opgewekte energie
+- Energiek Twenterand; wens om een klein project te starten. Daarmee ook ledenwerving
+- Vjenneruiters; dak is beschikbaar, wens om een klein rendement van het dak te krijgen
+
+
+## Voorwaardes
+
+- Coöperatie is eigenaar van de installatie
+- Deel van geld wordt door leden ingelegd (min 20%), rest lening bij bank of bij fonds (Nationaal Groenfonds of Ontwikkelfonds Opwek van Energie Samen, Energiefonds Overijssel)
+- Vergunningen zijn geregeld
+- Stichting Vjenneruiters verleent recht van opstal; krijgt daarvoor vergoeding van coöperatie
+- Vermogen tussen 15 en 100 kWp
+
+## Rekenmodel
+
+<iframe
+  src="dist/index.html?presentation=1"
+  title="Interactief dashboard Analyse BC"
+  loading="eager"
+  style="display:block;width:100%;height:560px;border:0;border-radius:12px;background:#f3f6f7;"
+></iframe>
+
+<p style="margin-top:8px;font-size:12px;"><a href="dist/index.html?presentation=1" target="_blank" rel="noopener">Open het interactieve dashboard met bewerkbare aannames en uitkomsten in een apart venster</a></p>
